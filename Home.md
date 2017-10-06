@@ -51,7 +51,9 @@ Advanced colour control (KCAL v2)
 
 Sound Control
 
-Intelli thermal v2.0 
+Intelli thermal v2.0
+
+Adreno Idler
 
 Powersuspend
 
