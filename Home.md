@@ -35,6 +35,8 @@ Added features includes...
 
 CPU voltage control
 
+CPU input boost
+
 CPU Freq Gov: INTELLIDEMAND, INTELLIACTIVE, SMARTMAX, LIONHEART, NIGHTMARE, ADAPTIVE, ALUCARD & ZZMOVE.
 
 CPU hotplugs: Intelli plug, Alucard, and mako hotplugs.
