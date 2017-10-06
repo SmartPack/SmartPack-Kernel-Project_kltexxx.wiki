@@ -1,3 +1,23 @@
+**32. October 4, 2017**
+Stable release: v10_r6
+Changes: CPU input boost (credit: sultanxda), which requires almost zero configuration, is added as a replacement of stock cpu boost. f2f is now nearly latest (I added almost all the commits from the mainstream Linux unless those are too difficult to implement. All the commits in the LOS kernel source code till date...
+
+**31. October 2, 2017**
+Stable release: v10_r5
+Changes: Camera black screen issue in RR (and others if any) should be fixed now. Adreno Idler (credits: arter97) is added. Another ton of commits related with f2f are merged from the mainstream Linux. All the commits in the LOS kernel source code till date...
+
+**30. September 27, 2017**
+Stable release: v10_r4
+Changes: kltespr and kltedv are now merged togother. Simple GPU Algorithm (credits: faux123) is added. Another ton of commits related with f2f are merged from the mainstream Linux. All the commits in the LOS kernel source code till date...
+
+**29. September 20, 2017**
+Stable release: v10_r3
+Changes: Another ton of commits related with f2f are merged from the mainstream Linux. All the commits in the LOS kernel source code till date...
+
+**28. September 14, 2017**
+Stable release: v10_r2
+Changes: A lot of commits related with f2f (and few for tcp and cpufreq) are merged from the mainstream Linux. All the commits in the LOS kernel source code till date...
+
 **27. September 06, 2017**
 
 Stable release: v10_r1
