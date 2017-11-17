@@ -73,4 +73,4 @@ a lot more...
 3. Wipe Cache/Dalvik Cache
 4. Reboot and enjoy
 
-## /* [Change-logs](https://github.com/SmartPack/SmartPack-Kernel-Project_kltexxx/wiki/Change-logs) */
+## /* [Change-logs](https://github.com/SmartPack/SmartPack-Kernel-Project_kltexxx/blob/Nougat/change-logs.md) */
