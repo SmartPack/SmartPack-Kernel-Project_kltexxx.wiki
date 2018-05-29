@@ -1,4 +1,4 @@
-# Welcome to the home page of SmartPack Kernel project [Galaxy S5]
+# Welcome to the home page of SmartPack Kernel project [kltexxx]
 [XDA forum](https://forum.xda-developers.com/galaxy-s5/unified-development/kernel-project-kltexxx-t3564206)
 
 This project is based on the stock [Lineage OS source code](https://github.com/LineageOS/android_kernel_samsung_msm8974).
@@ -24,6 +24,11 @@ Download and flash manually by
 1. Go to recovery (TWRP recommend)
 2. Flash Kernel
 3. Reboot and enjoy
+
+## /* Donations */
+If you want to appreciate my work, please consider donating to me as it is helpful to continue my projects more active, although it is not at all necessary.
+
+[![PayPal](https://www.paypalobjects.com/webstatic/mktg/Logo/pp-logo-200px.png)](https://www.paypal.me/sunilpaulmathew)
 
 ## /* Change-logs */
 * [Nougat](https://github.com/SmartPack/SmartPack-Kernel-Project_kltexxx/blob/Nougat/change-logs.md)
